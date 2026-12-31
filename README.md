@@ -1,5 +1,13 @@
 # Cosense MCP Server
 
+> [!WARNING]
+> **This package is deprecated and no longer maintained.** Please use the official tools instead:
+>
+> - Claude and ChatGPT: [Cosense Remote MCP Server](https://scrapbox.io/help/Cosense_Remote_MCP_Server) ([日本語](https://scrapbox.io/help-jp/Cosense_Remote_MCP_Server))
+> - AI agents such as Claude Code and Codex: [Cosense Skill & CLI](https://github.com/helpfeel/cosense-cli)
+>
+> The package is still available on npm, but it will not receive any updates.
+
 A MCP server for [Cosense](https://cosen.se).
 
 ## Tools
